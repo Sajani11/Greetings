@@ -16,6 +16,10 @@ function LeapYearCheck(year)
 
  function GradeCalculator(score)
  {
+    if (score < 0 || score > 100)
+    {
+        console.log("Invalid score");
+    }
     if(score >= 90 && score <= 100)
     {
         console.log("Grade: A");
